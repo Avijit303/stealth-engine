@@ -1,4 +1,14 @@
-# Stealth Engine
+<h1 align="center">Stealth Engine</h1>
+
+<div align="center">
+  <img src="assets/stealth-engine-logo.svg" alt="Stealth Engine — animated small-business workspace logo" width="100%" />
+
+  <p><strong>Run the work. Track what actually happens.</strong></p>
+
+  <a href="https://github.com/Avijit303/stealth-engine/actions/workflows/ci.yml">
+    <img src="https://github.com/Avijit303/stealth-engine/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI status" />
+  </a>
+</div>
 
 A local-first React workspace for organizing small-business work and tracking payments received and business costs. It is an operations tool, not an income forecast or a promise of earnings.
 
@@ -9,7 +19,7 @@ A local-first React workspace for organizing small-business work and tracking pa
 - Provides a work board for projects, lessons, orders, and service calls, with due dates, status, and quoted/agreed amounts clearly separated from collected payments.
 - Records payments and paid expenses with date, customer/vendor, description, and currency.
 - Calculates monthly received, costs, and net cash flow for the selected currency.
-- Saves the checklist and ledger in your browser's local storage.
+- Saves the checklist, work board, and ledger in your browser's local storage.
 - Exports cash transactions and work-board items as CSV for spreadsheets or backup.
 - Tests core data loading, monthly summaries, and safe CSV export; GitHub Actions runs tests and a production build on Node.js 18, 20, and 22.
 
@@ -36,17 +46,6 @@ The app does not connect to banks, payment providers, marketplaces, or customer 
 
 Currency selection changes which currency is included in the monthly summary; it does not convert or reconcile currencies. The tutoring workflow advises using a privacy-safe learner reference and not storing minors' personal information here. Food-business and trade reminders are prompts to check local rules, not legal or safety advice. This is a lightweight personal tracker, not accounting, tax, invoicing, inventory, or financial advice.
 
-## Publish to GitHub
+## Repository
 
-Install Node.js, run `npm install` to create the dependency lockfile, and create a new repository named `stealth-engine` under `Avijit303`. Then authenticate Git on your computer and run these commands from this folder. The explicit staging list includes only application files; it leaves the unrelated notes and reports in this folder out of GitHub.
-
-```bash
-git init
-git add .gitignore .github/workflows/ci.yml README.md index.html package.json package-lock.json src tests vite.config.js stealth_income_engine.jsx
-git commit -m "Build local-first small-business dashboard"
-git branch -M main
-git remote add origin https://github.com/Avijit303/stealth-engine.git
-git push -u origin main
-```
-
-GitHub Actions will run the tests and production build after the first push.
+Source code and automated build/test status: [github.com/Avijit303/stealth-engine](https://github.com/Avijit303/stealth-engine).
